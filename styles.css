@@ -21,9 +21,10 @@ header {
   flex-direction: column;
   justify-content: space-between;
   justify-items: center;
-  min-height: 20vh;
   gap: clamp(1rem, 2vh, 2rem);
   margin: clamp(20px, 8vw, 100px);
+  flex-shrink: 0;
+  margin-bottom: 1rem;
 }
 
 header .headings {
@@ -42,10 +43,11 @@ header .headings {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 1vh;
+  gap: 0.5rem;
   list-style: none;
   text-decoration: none;
   color: #354463;
+  font-size: 0.8rem;
 }
 
 .navigation a {
@@ -55,17 +57,15 @@ header .headings {
 }
 
 .donate-button {
-  padding: clamp(1rem, 1vw, 2rem);
+  padding: 1rem;
   background: #c1f7d5 0% 0% no-repeat padding-box;
   border: none;
   cursor: pointer;
   color: #354463;
   font-weight: bold;
-  font-size: 1.2rem;
-  line-height: 22px;
+  font-size: 18px;
   font-family: Helvetica;
   border-radius: 50px;
-  display: grid;
   place-items: center;
 }
 
@@ -75,7 +75,7 @@ header .headings {
   background-image: url(images/poster1/mobile2.png);
   background-size: cover;
   background-repeat: no-repeat;
-  height: 80vh;
+  min-height: 80vh;
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -87,12 +87,12 @@ header .headings {
   position: relative;
   display: flex;
   flex-direction: column;
-  min-height: clamp(200px, 30vh, 550px);
   flex-shrink: 0;
   background-color: white;
   margin-top: auto;
   margin-bottom: 2rem;
   padding: 2rem 1rem;
+  gap: 2rem;
 }
 
 .poster-1 .headings {
@@ -101,6 +101,7 @@ header .headings {
   display: flex;
   align-items: center;
   font-size: 2.5rem;
+  margin-bottom: 3rem;
 }
 
 .text-cards .floating-tag,
@@ -120,19 +121,23 @@ header .headings {
 }
 
 .sub-heading {
-  margin-top: 1rem;
   font-size: clamp(1.5rem, 1.8vw, 2rem);
   justify-self: center;
   font-weight: bold;
   text-align: center;
+  line-height: 1.7rem;
 }
 
 .read-more {
+  display: flex;
   margin-top: auto;
   font-size: 0.85rem;
   text-align: center;
+  width: 32ch;
   text-decoration: underline;
+  align-content: center;
   opacity: 0.8;
+  margin-left: 3rem;
 }
 
 /* info */
@@ -214,7 +219,8 @@ header .headings {
   color: #354463;
   position: relative;
   width: 100%;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 2rem;
   text-align: center;
   line-height: 1.5;
@@ -228,7 +234,7 @@ header .headings {
   font-size: 1.2rem;
 }
 
-.card-image img {
+.card-image {
   position: absolute;
   width: 80%;
   top: 0;
@@ -260,7 +266,7 @@ header .headings {
   background-position: center;
   color: #ffffff;
   width: 100%;
-  min-height: 100vh;
+
   flex-shrink: 0;
   background-repeat: no-repeat;
 }
@@ -309,6 +315,9 @@ header .headings {
 .card-content h3 {
   font-size: 1.5rem;
   font-weight: bold;
+}
+.card-content p {
+  opacity: 0.8;
 }
 
 .side-icons {
@@ -360,7 +369,6 @@ header .headings {
 
 .image-div {
   position: relative;
-  height: 150%;
   display: flex;
   flex-direction: column;
   gap: 2rem;
@@ -386,10 +394,7 @@ header .headings {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  bottom: -25rem;
   color: #ffffff;
-  height: 100%;
-  width: 100%;
 }
 
 .information .said {
@@ -445,7 +450,8 @@ header .headings {
   flex-direction: column;
   color: #ffffff;
 }
-.floating-tag-event {
+.floating-tag-event,
+.floating-tag-news {
   position: absolute;
   top: 0;
   left: 50%;
@@ -525,14 +531,15 @@ header .headings {
   border-radius: 50px;
   padding: 0 1rem;
 }
-.subscribe button {
+.subscribe-button {
   width: 30%;
   height: 40px;
   border: none;
   border-radius: 50px;
-  padding: 0 1rem;
+  padding: 0 0.5rem;
   background-color: #354463;
   color: #c1f7d5;
+  font-weight: bold;
 }
 
 /* footer */
@@ -550,7 +557,7 @@ footer {
   line-height: 1.5rem;
 }
 .end-title {
-  grid-row: 3 / 6;
+  grid-row: 3 / span 2;
   grid-column: 2;
   font-size: 3rem;
   line-height: 4rem;
@@ -562,4 +569,297 @@ footer {
 }
 .footer-content a {
   color: #354463;
+}
+.contact address{
+  font-style: normal;
+}
+
+/* tablet view */
+@media (min-width: 480px) and (max-width: 1023px) {
+  /* header */
+
+  header {
+    flex-direction: row;
+  }
+  .header-container {
+    flex-direction: column;
+    align-items: start;
+    text-align: start;
+    gap: 1rem;
+    width: 70%;
+  }
+  .header-container .headings {
+    font-size: 1rem;
+  }
+  .navigation {
+    flex-direction: row;
+    font-size: 0.7rem;
+    gap: 1rem;
+  }
+  .donate-button {
+    width: 180px;
+    height: 48px;
+    padding: 16px 16px 10px 14px;
+    text-align: center;
+  }
+
+  /* poster 1 */
+
+  .text-cards {
+    padding: 2rem;
+  }
+  .sub-heading {
+    text-align: start;
+    font: 2rem;
+  }
+  .read-more {
+    font-size: 0.8rem;
+    margin: 0;
+
+    white-space: nowrap;
+  }
+
+  .text-cards .floating-tag {
+    top: 0;
+    left: 25%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* info */
+  .info-list {
+    row-gap: 1rem;
+    column-gap: 2rem;
+  }
+  .info-list dt {
+    font-size: 1rem;
+  }
+  .info-list dd {
+    font-size: 0.65rem;
+  }
+
+  /* plan */
+  .headings-plan {
+    align-items: start;
+  }
+  .headings-plan p {
+    text-align: start;
+    font-size: 1.25rem;
+  }
+  .image-cards {
+    flex-direction: row;
+    flex-direction: row-reverse;
+    font-size: 1rem;
+    gap: 1rem;
+    padding-top: 2rem;
+  }
+  .image-cards h3 {
+    font-size: 1rem;
+    text-align: start;
+  }
+  .image-cards p {
+    font-size: 0.6rem;
+    text-align: start;
+  }
+
+  .image-cards img {
+    width: 40%;
+  }
+  .button {
+    flex-basis: 50%;
+    align-self: end;
+    margin-bottom: 2rem;
+  }
+  .image-info {
+    flex-basis: 50%;
+  }
+  .card-image {
+    width: 100%;
+    top: 0;
+    left: 25%;
+    transform: translate(-50%, -20%);
+  }
+  .image-cards-container {
+    gap: 1rem;
+  }
+
+  /* poster 2 */
+
+  .poster2 {
+    flex-direction: row;
+    row-gap: 1rem;
+    background-image: url(images/did-you-know/did-you-know-back.png);
+  }
+
+  .poster2 .headings {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    gap: 1rem;
+    flex-basis: 40%;
+  }
+  .poster2 .headings h2 {
+    font-size: 2rem;
+  }
+  .title-poster2 {
+    font-size: 2.3rem;
+  }
+  .round-button-action {
+    width: 100%;
+  }
+
+  .card-content h3 {
+    font-size: 1rem;
+  }
+  .card-content p {
+    font-size: 0.6rem;
+    line-height: 0.7rem;
+  }
+  .text-card {
+    padding: 0.5rem 0.5rem;
+    padding-top: 1rem;
+    gap: 0.2rem;
+  }
+
+  #did-you-know {
+    top: 0;
+    left: 40%;
+    transform: translate(-50%, -50%);
+  }
+  .card-content {
+    padding: 0.2rem 0.5rem;
+    gap: 0.5rem;
+  }
+
+  .text-cards {
+    flex-basis: 60%;
+  }
+
+  /* stories */
+  .stories {
+    padding-bottom: 10rem;
+  }
+  .floating-tag-stories {
+    position: absolute;
+    top: 0;
+    left: 22%;
+    transform: translate(-50%, -50%);
+  }
+  .image-lady {
+    width: 90%;
+  }
+  .information {
+    position: absolute;
+    top: 90%;
+    left: 10%;
+    width: 90%;
+    margin: 0;
+    display: flex;
+    justify-items: flex-start;
+  }
+  .information .said {
+    font-size: 0.65rem;
+    text-align: start;
+  }
+  .information .speaker {
+    font-size: 0.5rem;
+    text-align: start;
+  }
+  .information .round-button {
+    margin: 0;
+  }
+
+  /* action */
+  .action {
+    gap: 1.5rem;
+  }
+  .action .headings {
+    font-size: 1.7rem;
+    text-align: start;
+  }
+  .card-image-text {
+    flex-direction: row;
+  }
+  .card-image-text img {
+    width: 45%;
+    height: 40%;
+  }
+
+  .text-content h3 {
+    font-size: 1.1rem;
+    text-align: start;
+    line-height: 1rem;
+    padding-top: 3rem;
+  }
+  .text-content p {
+    font-size: 0.67rem;
+    line-height: 1rem;
+    text-align: start;
+  }
+
+  .floating-tag-event {
+    top: 0;
+    left: 69%;
+    transform: translateX(-50%);
+  }
+  #second-card {
+    flex-direction: row-reverse;
+  }
+  .floating-tag-news {
+    top: 0;
+    left: 15%;
+    transform: translateX(-50%);
+  }
+  .text-content .round-button {
+    margin: 0;
+  }
+  .text-content {
+    align-items: flex-start;
+  }
+
+  /* subscribe */
+  .submission h3 {
+    font-size: 0.8rem;
+    max-width: 70%;
+  }
+  .subscribe-button input {
+    flex-basis: 90%;
+  }
+  .subscribe-button {
+    flex-basis: 30%;
+  }
+
+  /* footer */
+  .footer-content {
+    grid-template-columns: 2fr 1fr 2fr;
+    grid-template-rows: 1fr 2fr;
+    align-items: start;
+    column-gap: 2rem;
+    row-gap: 2rem;
+    
+  }
+
+  .footer-content li,
+  p {
+    font-size: 0.5rem;
+    line-height: 0.8rem;
+  }
+  .footer-content address {
+    font-size: 0.5rem;
+    line-height: 0.8rem;
+    white-space: nowrap;
+  }
+  .footer-content h3 {
+    font-size: 0.8rem;
+    line-height: 1rem;
+  }
+  .more {
+    grid-column: 2;
+  }
+  .end-title {
+    grid-row: 2;
+    grid-column: 3;
+    font-size: 2rem;
+    line-height: 2.5rem;
+  }
+
 }
