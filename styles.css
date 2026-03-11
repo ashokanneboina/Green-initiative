@@ -451,7 +451,7 @@ header .headings {
 }
 .action .headings {
   color: #ffffff;
-  font-style: normal;
+  font-family: "Flood";
   text-transform: uppercase;
   text-align: center;
   font-size: 2.9rem;
@@ -636,8 +636,8 @@ footer {
 
   .text-cards .floating-tag {
     top: 0;
-    left: 25%;
-    transform: translate(-50%, -50%);
+    left: 10%;
+    transform: translateY(-50%);
   }
 
   /* info */
@@ -740,8 +740,8 @@ footer {
 
   #did-you-know {
     top: 0;
-    left: 40%;
-    transform: translate(-50%, -50%);
+    left: 9%;
+    transform: translateY(-50%);
   }
   .card-content {
     padding: 0.2rem 0.5rem;
@@ -792,6 +792,7 @@ footer {
     height: auto;
   }
   .action .headings {
+    font-family: "Flood";
     font-size: 1.7rem;
     text-align: start;
   }
@@ -817,16 +818,16 @@ footer {
 
   .floating-tag-event {
     top: 0;
-    left: 69%;
-    transform: translateX(-50%);
+    left: 54%;
+    transform: translateY(-50%);
   }
   #second-card {
     flex-direction: row-reverse;
   }
   .floating-tag-news {
     top: 0;
-    left: 15%;
-    transform: translateX(-50%);
+    left: 0%;
+    transform: translateY(-50%);
   }
   .text-content .round-button {
     margin: 0;
@@ -956,8 +957,8 @@ footer {
 
   .text-cards .floating-tag {
     top: 0;
-    left: 25%;
-    transform: translate(-50%, -50%);
+    left: 10%;
+    transform: translateY(-50%);
   }
 
   /* info */
@@ -1097,8 +1098,8 @@ footer {
 
   #did-you-know {
     top: 0;
-    left: 25%;
-    transform: translate(-50%, -50%);
+    left: 10%;
+    transform: translateY(-50%);
   }
   .card-content {
     gap: 0.5rem;
@@ -1109,7 +1110,7 @@ footer {
     flex-basis: 50%;
   }
   .side-icons {
-    gap: 0.5rem;
+    gap: 1rem;
   }
 
   /* stories */
@@ -1189,8 +1190,8 @@ footer {
 
   .floating-tag-event {
     top: 0;
-    left: 69%;
-    transform: translateX(-50%);
+    left: 13rem;
+    transform: translateY(-50%);
   }
   #second-card {
     flex-direction: row-reverse;
@@ -1204,8 +1205,8 @@ footer {
   }
   .floating-tag-news {
     top: 0;
-    left: 15%;
-    transform: translateX(-50%);
+    left: 0%;
+    transform: translateY(-50%);
   }
   .text-content .round-button {
     margin: 0;
