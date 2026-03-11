@@ -1189,12 +1189,21 @@ footer {
   }
 
   .floating-tag-event {
+    position: absolute;
     top: 0;
-    left: 13rem;
-    transform: translateY(-50%);
+    left: 61%;
+    right: 40%;
+    transform: translate(0%, 0%);
   }
   #second-card {
     flex-direction: row-reverse;
+  }
+  #first-card img {
+    width: 55%;
+    height: 55%;
+  }
+  #first-card .text-content {
+    width: 40%;
   }
   #second-card img {
     width: 55%;
