@@ -76,7 +76,7 @@ header .headings {
 /* poster 1 */
 
 .poster-1 {
-  background-image: url(images/poster1/mobile2.png);
+  background-image: url("../images/poster1/mobile2.png");
   background-size: cover;
   background-repeat: no-repeat;
   min-height: auto;
@@ -264,7 +264,7 @@ header .headings {
   flex-direction: column;
   gap: 2rem;
   padding: 3rem 2rem;
-  background-image: url(images/poster2/poster-2.png);
+  background-image: url("../images/poster2/poster-2.png");
   background-size: cover;
   background-position: center;
   color: #ffffff;
@@ -703,7 +703,7 @@ footer {
   .poster2 {
     flex-direction: row;
     row-gap: 1rem;
-    background-image: url(images/did-you-know/did-you-know-back.png);
+    background-image: url("../images/did-you-know/did-you-know-back.png");
   }
 
   .poster2 .headings {
@@ -927,7 +927,7 @@ footer {
   .poster-1 {
     flex-direction: row-reverse;
     padding: 3rem 3rem;
-    background-image: url(images/poster1/desktop1.png);
+    background-image: url("../images/poster1/desktop1.png");
     background-size: cover;
     gap: 2rem;
     align-items: flex-start;
@@ -1058,7 +1058,7 @@ footer {
   .poster2 {
     flex-direction: row;
     row-gap: 1rem;
-    background-image: url(images/poster2/desktop/desktop1.png);
+    background-image: url("../images/poster2/desktop/desktop1.png");
     background-size: cover;
     padding: 3rem;
     padding-top: 1rem;

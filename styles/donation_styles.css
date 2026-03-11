@@ -38,7 +38,7 @@ main {
   color: #ffffff;
   padding: 1rem 2rem;
   gap: 1rem;
-  background-image: url(images/donation/donation-background.png);
+  background-image: url("../images/donation/donation-background.png");
 }
 .heading-donation {
   font-family: "Flood";
@@ -192,7 +192,7 @@ footer {
     max-width: 15rem;
   }
   main {
-    background-image: url(images/donation/tablet/tablet-donation.png);
+    background-image: url("../images/donation/tablet/tablet-donation.png");
     background-size: 100% auto;
     background-repeat: no-repeat;
     background-position: center;
@@ -277,7 +277,7 @@ footer {
     line-height: 0.8rem;
   }
   main {
-    background-image: url(images/donation/desktop/desktop-donation-background.png);
+    background-image: url("../images/donation/desktop/desktop-donation-background.png");
     background-size: 110% auto;
     background-repeat: no-repeat;
     background-position: center;
