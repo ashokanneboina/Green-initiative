@@ -1130,7 +1130,7 @@ footer {
     align-items: flex-end;
   }
   .lady-baby-image {
-    content: url(images/stories/lady-baby-desktop/lady-baby.png);
+    content: url("../images/stories/lady-baby-desktop/lady-baby.png");
   }
 
   .information {
